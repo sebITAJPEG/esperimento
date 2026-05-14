@@ -1,10 +1,10 @@
 import './App.css'
-import Minesweeper from './components/Minesweeper'
+import ForestScene from './components/ForestScene'
 
 function App() {
   return (
     <div className="App">
-      <Minesweeper />
+      <ForestScene />
     </div>
   )
 }
